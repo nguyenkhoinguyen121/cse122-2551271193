@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #FFFFFF;
+}
+
+.tour {
+    max-width: 820px;
+    margin: 24px auto;
+    padding: 28px 36px;
+    background: linear-gradient(160deg, #C9A227, #A8861B);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    margin: 0 0 18px;
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 26px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+p {
+    text-align: justify;
+    line-height: 1.55;
+}
+
+.great-wall {
+    float: right;
+    width: 260px;
+    max-width: 42%;
+    margin: 0 0 14px 18px;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+    .tour {
+        margin: 0;
+        padding: 18px;
+    }
+
+    .great-wall {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 14px;
+    }
+}
