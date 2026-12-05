@@ -1,0 +1,67 @@
+:root {
+    --poem-background: #FFFDE7;
+    --poem-border: #9E9E9E;
+    --title-background: #FFD9E6;
+    --poem-blue: #0033CC;
+    --poem-red: #D40000;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 32px 16px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.poem {
+    width: 640px;
+    max-width: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+    border: 1px solid var(--poem-border);
+    background-color: var(--poem-background);
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 20px;
+    padding: 6px 0;
+    background-color: var(--title-background);
+    color: var(--poem-red);
+    font-size: 26px;
+}
+
+.stanza {
+    margin: 0;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.stanza-blue {
+    color: var(--poem-blue);
+}
+
+.stanza-red {
+    color: var(--poem-red);
+}
+
+hr {
+    width: 55%;
+    margin: 18px auto;
+    border: 0;
+    border-top: 1px solid var(--poem-blue);
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .poem {
+        padding: 20px 16px;
+    }
+}
