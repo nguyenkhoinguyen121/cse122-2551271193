@@ -1,0 +1,256 @@
+:root {
+    color-scheme: light;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263445;
+    background: #f1f5f9;
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+}
+
+.site-header {
+    padding: 28px 24px;
+    background: #fff;
+    border-bottom: 4px solid #1668c1;
+}
+
+.site-header-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.site-name {
+    margin: 0;
+    color: #1668c1;
+    font-size: clamp(26px, 4vw, 36px);
+    line-height: 1.15;
+}
+
+.site-tagline {
+    margin: 8px 0 0;
+    color: #68778a;
+    font-size: 15px;
+}
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 24px;
+    max-width: 1180px;
+    margin: 24px auto;
+    padding: 0 16px;
+    align-items: start;
+}
+
+.sidebar {
+    position: sticky;
+    top: 16px;
+    padding: 18px 14px;
+    background: #fff;
+    border: 1px solid #dce5ef;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(28, 54, 82, 0.06);
+}
+
+.sidebar h2 {
+    margin: 0 8px 12px;
+    color: #52657b;
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.sidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar li + li {
+    margin-top: 4px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 8px;
+    border-radius: 5px;
+    color: #34495e;
+    font-size: 15px;
+    line-height: 1.35;
+    text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar a:focus-visible {
+    background: #eaf3ff;
+    color: #1459a6;
+    outline: none;
+}
+
+main {
+    min-width: 0;
+}
+
+.category {
+    margin-bottom: 22px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #dce5ef;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(28, 54, 82, 0.06);
+    scroll-margin-top: 16px;
+}
+
+.category h2 {
+    margin: 0;
+    padding: 13px 18px;
+    background: #1668C1;
+    color: #fff;
+    font-size: 19px;
+    line-height: 1.35;
+}
+
+.article-list {
+    padding: 0 18px;
+}
+
+.article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 140px;
+    gap: 18px;
+    padding: 18px 0;
+    align-items: center;
+}
+
+.article + .article {
+    border-top: 1px solid #e6edf4;
+}
+
+.article h3 {
+    margin: 0 0 7px;
+    color: #1459a6;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.article p {
+    margin: 0;
+    color: #536477;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.article img {
+    display: block;
+    width: 140px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 5px;
+    background: #e8eef5;
+}
+
+.back-to-top {
+    display: block;
+    padding: 0 18px 16px;
+    color: #1668c1;
+    font-size: 13px;
+    text-align: right;
+    text-decoration: none;
+}
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
+    color: #0c4788;
+    text-decoration: underline;
+}
+
+.travel-note {
+    margin: 18px;
+    padding: 16px;
+    border-left: 3px solid #1668c1;
+    background: #f3f8fe;
+    color: #536477;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.site-footer {
+    padding: 18px 16px;
+    color: #718096;
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        padding: 22px 16px;
+    }
+
+    .page-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 16px;
+    }
+
+    .sidebar {
+        position: static;
+        padding: 14px;
+    }
+
+    .sidebar ul {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+        gap: 2px 6px;
+    }
+
+    .sidebar li + li {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 440px) {
+    .page-layout {
+        padding: 0 10px;
+    }
+
+    .article-list {
+        padding: 0 14px;
+    }
+
+    .article {
+        grid-template-columns: minmax(0, 1fr) 104px;
+        gap: 12px;
+    }
+
+    .article img {
+        width: 104px;
+        height: 82px;
+    }
+
+    .article h3 {
+        font-size: 15px;
+    }
+
+    .article p {
+        font-size: 13px;
+    }
+
+    .category h2 {
+        font-size: 17px;
+    }
+
+    .back-to-top {
+        padding-right: 14px;
+    }
+}
