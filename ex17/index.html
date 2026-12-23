@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <form class="the-dk" id="bieu-mau-dang-ky" novalidate>
+        <h1>Đăng ký tài khoản</h1>
+
+        <div class="nhom-truong">
+            <label for="ho-ten">Họ và tên</label>
+            <input id="ho-ten" name="ho-ten" type="text" placeholder="Nguyễn Văn An">
+            <div class="tb" id="tb-ho-ten"></div>
+        </div>
+
+        <div class="nhom-truong">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="an.nv@example.com">
+            <div class="tb" id="tb-email"></div>
+        </div>
+
+        <div class="nhom-truong">
+            <label for="mat-khau">Mật khẩu</label>
+            <input id="mat-khau" name="mat-khau" type="password" placeholder="Ít nhất 6 ký tự">
+            <div class="tb" id="tb-mat-khau"></div>
+        </div>
+
+        <div class="nhom-truong">
+            <label for="xac-nhan-mat-khau">Xác nhận mật khẩu</label>
+            <input id="xac-nhan-mat-khau" name="xac-nhan-mat-khau" type="password" placeholder="Nhập lại mật khẩu">
+            <div class="tb" id="tb-xac-nhan-mat-khau"></div>
+        </div>
+
+        <button type="submit">Đăng ký</button>
+        <div class="thong-bao-tong" id="thong-bao-tong" aria-live="polite"></div>
+    </form>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

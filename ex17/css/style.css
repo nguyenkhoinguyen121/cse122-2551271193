@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px 16px;
+    background: #fff7ed;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.the-dk {
+    width: 100%;
+    max-width: 560px;
+    padding: 28px;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.the-dk h1 {
+    margin: 0 0 22px;
+    text-align: center;
+    color: #c2410c;
+    font-size: 28px;
+}
+
+.nhom-truong {
+    margin-bottom: 14px;
+}
+
+.nhom-truong label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 700;
+}
+
+.nhom-truong input {
+    width: 100%;
+    height: 44px;
+    border: 2px solid #d1d5db;
+    border-radius: 7px;
+    padding: 0 12px;
+    background: #ffffff;
+    font-size: 16px;
+}
+
+.nhom-truong input.loi {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+
+.nhom-truong input.ok {
+    border-color: #16a34a;
+    background: #ffffff;
+}
+
+.tb {
+    min-height: 20px;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.tb.loi {
+    color: #dc2626;
+}
+
+.tb.ok {
+    color: #16a34a;
+}
+
+.the-dk button {
+    width: 100%;
+    height: 46px;
+    border: 0;
+    border-radius: 8px;
+    background: #c2410c;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.thong-bao-tong {
+    min-height: 20px;
+    margin-top: 12px;
+    text-align: center;
+    font-weight: 700;
+}
+
+@media (max-width: 480px) {
+    .the-dk {
+        padding: 20px 16px;
+    }
+}
