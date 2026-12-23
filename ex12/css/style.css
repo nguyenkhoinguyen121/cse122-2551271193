@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 12px;
+    background: #eef2f5 url("../images/Nen.gif") repeat;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.to-lich {
+    min-height: 238px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+    text-align: center;
+}
+
+.nam,
+.ngay,
+.thang,
+.thu {
+    line-height: 1.08;
+}
+
+.nam,
+.ngay {
+    color: #C62828;
+}
+
+.nam {
+    font-size: 14px;
+}
+
+.thang,
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+}
+
+.thang {
+    margin: 8px 0 14px;
+}
+
+.ngay {
+    margin-bottom: 8px;
+    font-size: 52px;
+    font-weight: 700;
+}
+
+.chao {
+    margin: 16px 0;
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+}
+
+#form-lich {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 10px;
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.truong-nhap {
+    display: grid;
+    gap: 5px;
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.truong-nhap label {
+    font-size: 14px;
+}
+
+.truong-nhap input {
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font: inherit;
+    text-align: center;
+}
+
+#form-lich button {
+    height: 38px;
+    border: 0;
+    border-radius: 5px;
+    background: #1565C0;
+    color: #fff;
+    cursor: pointer;
+}
+
+#form-lich button:hover,
+#form-lich button:focus-visible {
+    background: #0d4f99;
+}
+
+@media (max-width: 420px) {
+    #form-lich {
+        flex-wrap: wrap;
+    }
+
+    .truong-nhap {
+        flex-basis: calc(33.333% - 7px);
+    }
+
+    #form-lich button {
+        width: 100%;
+    }
+}
