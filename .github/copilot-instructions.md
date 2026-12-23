@@ -2,28 +2,48 @@
 
 ## Project overview
 
-- This repository is currently an empty CSE 122 starter repository.
-- The only tracked project file is `README.md`, which contains only the repository name.
-- Do not assume there is an existing build system, source layout, test framework, or package dependency until the project files indicate otherwise.
+- This is a small CSE 122 HTML/CSS repository.
+- Assignment work is stored in separate numbered directories from `ex01/` through `ex14/`.
+- Each exercise is standalone: its entry page is `exNN/index.html`, with styles in `exNN/css/style.css` and images in `exNN/images/`.
+- The README contains only the repository name unless a task asks to update it.
+- There is no package manifest, build system, framework, or automated test suite.
+- Exercise pages are Vietnamese-language HTML pages that use plain HTML/CSS and local image assets.
 
 ## Working in this repository
 
-- Keep changes small and directly tied to the requested task.
-- Before editing, inspect the repository and identify the relevant existing files.
-- If implementation work introduces a source, build, or test setup, follow the conventions established by the project files you create rather than inventing a large framework unnecessarily.
-- Keep `README.md` accurate when the repository gains setup instructions, entry points, or usage requirements.
-- Do not add dependencies or generated configuration unless they are necessary for the requested work.
-- Preserve unrelated changes and avoid reformatting untouched files.
+- Inspect the target exercise directory before editing and preserve any existing exercise-specific patterns.
+- Keep changes isolated to the requested exercise unless the task explicitly asks to update shared or multiple exercises.
+- Use the next available numbered directory for a separate exercise (currently `ex15/`); do not rename or merge existing exercise folders.
+- Keep `index.html` at the exercise directory root.
+- Keep styles in `css/` and images in `images/` within the same exercise directory.
+- Use relative paths that continue to work when the exercise is opened directly in a browser.
+- Preserve the Vietnamese content and UTF-8 text unless a task explicitly requires changing copy.
+- Do not introduce dependencies, generated configuration, JavaScript frameworks, or build tooling unless explicitly requested.
+- Reuse an exercise's existing section or wrapper classes before introducing new layout classes.
+- Keep assets at their exercise-local path; for example, `ex05/images/rose.jpeg` is referenced by `ex05/index.html` as `images/rose.jpeg`.
 
-## File organization
+## HTML conventions
 
-- Use clear, conventional directory names once source code is added.
-- Put production code and tests in separate directories or at locations that match the selected language's established conventions.
-- Keep sample or assignment-specific artifacts organized and easy to run.
+- Keep HTML documents complete and well-formed: `<!DOCTYPE html>`, `html`, `head`, and `body`.
+- Match the existing document language and include `<meta charset="UTF-8">` and a responsive viewport meta tag.
+- Use semantic elements and meaningful headings.
+- Give content images descriptive `alt` text and decorative images empty `alt` text.
+- Link local stylesheets from the exercise directory, for example `css/style.css`.
+- Link local image assets relative to `index.html`, for example `images/greatwall.jpg`.
+- Prefer heading and section structure already used by the target exercise; do not change existing copy or IDs unless the task requires it.
 
-## Validation
+## CSS conventions
 
-- For documentation-only changes, no build or test run is required unless repository tests already exist.
-- Before completion, inspect the final diff and verify that only intended files changed.
-- Use the smallest applicable validation command once a build or test setup exists.
-- If no test or build command is defined, report that plainly rather than claiming validation ran.
+- Follow the existing plain CSS style and keep rules scoped to the relevant class or element.
+- Preserve existing layout behavior unless the requested change alters it.
+- Include mobile behavior with `@media` queries when layout changes affect small screens.
+- Use existing local conventions for spacing and formatting; do not reformat untouched CSS.
+- Use readable hex or `rgba()` values and ensure text remains readable against its background.
+
+## Validation and completion
+
+- Inspect the final diff and verify that only intended files changed.
+- For HTML or CSS changes, validate local stylesheet and image paths against the target exercise directory.
+- When visual verification is needed, serve the repository with `python3 -m http.server 8000` and open the relevant `exNN/index.html` in a browser.
+- At minimum, check the page at a desktop and narrow viewport.
+- Report that no automated test/build command exists if no validation runner is available.
