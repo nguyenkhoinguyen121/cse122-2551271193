@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiệu ứng ảnh CSS3 và SVG</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="phong-thi-nghiem">
+        <section class="khung-anh" aria-label="Khu vực trưng bày hiệu ứng ảnh">
+            <svg class="bo-loc-svg" aria-hidden="true">
+                <filter id="song" x="-20%" y="-20%" width="140%" height="140%">
+                    <feTurbulence type="turbulence" baseFrequency="0.015 0.08" numOctaves="2" seed="3" result="noise"/>
+                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G"/>
+                </filter>
+            </svg>
+
+            <img id="anh-hieu-ung" src="images/hoahong.gif" alt="Hoa hồng">
+            <h1>Special For You</h1>
+        </section>
+
+        <div class="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+            <button type="button" class="nut-hieu-ung dang-chon" data-effect="gray">Gray</button>
+            <button type="button" class="nut-hieu-ung" data-effect="xray">Xray</button>
+            <button type="button" class="nut-hieu-ung" data-effect="invert">Invert</button>
+            <button type="button" class="nut-hieu-ung" data-effect="fliph">FlipH</button>
+            <button type="button" class="nut-hieu-ung" data-effect="flipv">FlipV</button>
+            <button type="button" class="nut-hieu-ung" data-effect="glow">Glow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="shadow">Shadow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="boldshadow">Bold Shadow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="dropshadow">DropShadow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="blur">Blur</button>
+            <button type="button" class="nut-hieu-ung" data-effect="wave">Wave</button>
+            <button type="button" class="nut-hieu-ung" data-effect="mask">Mask</button>
+            <button type="button" class="nut-hieu-ung" data-effect="alpha">Alpha</button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
