@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pricing {
+    width: min(1120px, calc(100% - 32px));
+    margin: 32px auto;
+}
+
+.tieu-de {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.tieu-de h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+}
+
+.tieu-de p {
+    margin: 0;
+    color: #64748b;
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 20px;
+}
+
+.plan {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 26px 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.plan.hot {
+    border: 2px solid #4f46e5;
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(79, 70, 229, 0.22);
+}
+
+.tag {
+    display: inline-block;
+    padding: 7px 10px;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: #4338ca;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.plan h2 {
+    margin: 16px 0 12px;
+    font-size: 22px;
+}
+
+.price {
+    min-height: 58px;
+    color: #1e293b;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.price span {
+    margin-left: 6px;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.benefits {
+    flex: 1;
+    margin: 16px 0 20px;
+    padding: 0;
+    color: #475569;
+    line-height: 1.7;
+    list-style: none;
+}
+
+.plan-button {
+    width: 100%;
+    display: block;
+    margin-top: auto;
+    padding: 12px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #334155;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.plan-button-primary {
+    border-color: #4f46e5;
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .pricing {
+        width: calc(100% - 24px);
+        margin: 20px auto;
+    }
+
+    .plans {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .plan.hot {
+        transform: none;
+    }
+}
