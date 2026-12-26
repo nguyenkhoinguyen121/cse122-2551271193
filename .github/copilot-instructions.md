@@ -5,7 +5,7 @@ Follow these shared rules for every change in this repository.
 ## Project overview
 
 - This is a small CSE 122 HTML/CSS repository.
-- Assignment work is stored in standalone numbered directories from `ex01/` through `ex29/`.
+- Assignment work is stored in standalone numbered directories from `ex01/` through `ex30/`.
 - Each exercise is standalone: its entry page is `exNN/index.html`, with styles in `exNN/css/style.css` and images in `exNN/images/`.
 - Some exercises also use plain JavaScript in `exNN/js/script.js`; there is no framework or module system.
 - The README contains only the repository name unless a task asks to update it.
@@ -16,7 +16,7 @@ Follow these shared rules for every change in this repository.
 
 - Inspect the target exercise directory before editing and preserve any existing exercise-specific patterns.
 - Keep changes isolated to the requested exercise unless the task explicitly asks to update shared or multiple exercises.
-- Use the next available numbered directory for a separate exercise (currently `ex30/`); do not rename or merge existing exercise folders.
+- Use the next available numbered directory for a separate exercise (currently `ex31/`); do not rename or merge existing exercise folders.
 - Keep `index.html` at the exercise directory root.
 - Keep styles in `css/` and images in `images/` within the same exercise directory.
 - Use relative paths that continue to work when the exercise is opened directly in a browser.

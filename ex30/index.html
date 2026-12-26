@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng điều khiển học phần Web</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="dashboard-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">CSE.TLU Admin</div>
+            <nav class="sidebar-nav" aria-label="Điều hướng quản trị">
+                <button class="sidebar-link active" type="button" data-section="tong-quan">
+                    Tổng quan
+                </button>
+                <button class="sidebar-link" type="button" data-section="sinh-vien">
+                    Sinh viên
+                </button>
+                <button class="sidebar-link" type="button" data-section="bai-tap">
+                    Bài tập
+                </button>
+                <button class="sidebar-link" type="button" data-section="bao-cao">
+                    Báo cáo
+                </button>
+            </nav>
+        </aside>
+
+        <section class="dashboard-content">
+            <header class="dashboard-header">
+                <h1>Bảng điều khiển học phần Web</h1>
+                <button class="btn btn-primary btn-sm" type="button" id="nut-theme">+ Thêm</button>
+            </header>
+
+            <div class="row g-3 stat-grid">
+                <div class="col-md-3 col-6">
+                    <article class="stat-card">
+                        <span class="stat-label">Sinh viên</span>
+                        <strong class="stat-number text-primary">128</strong>
+                        <div class="progress"><div class="progress-bar bg-primary" style="width: 74%"></div></div>
+                    </article>
+                </div>
+                <div class="col-md-3 col-6">
+                    <article class="stat-card">
+                        <span class="stat-label">Đã nộp</span>
+                        <strong class="stat-number text-success">96</strong>
+                        <div class="progress"><div class="progress-bar bg-success" style="width: 68%"></div></div>
+                    </article>
+                </div>
+                <div class="col-md-3 col-6">
+                    <article class="stat-card">
+                        <span class="stat-label">Chưa nộp</span>
+                        <strong class="stat-number text-warning">32</strong>
+                        <div class="progress"><div class="progress-bar bg-warning" style="width: 26%"></div></div>
+                    </article>
+                </div>
+                <div class="col-md-3 col-6">
+                    <article class="stat-card">
+                        <span class="stat-label">Điểm TB</span>
+                        <strong class="stat-number text-danger">7.8</strong>
+                        <div class="progress"><div class="progress-bar bg-danger" style="width: 78%"></div></div>
+                    </article>
+                </div>
+            </div>
+
+            <section class="chapter-card" aria-labelledby="tieu-de-tien-do">
+                <h2 id="tieu-de-tien-do">Tiến độ theo chương</h2>
+                <ul class="list-group">
+                    <li class="list-group-item">
+                        <span>Chương 1: HTML5 Cơ bản</span>
+                        <span class="badge bg-success">Hoàn thành</span>
+                    </li>
+                    <li class="list-group-item">
+                        <span>Chương 2: JavaScript DOM</span>
+                        <span class="badge bg-primary">Đang học</span>
+                    </li>
+                    <li class="list-group-item">
+                        <span>Chương 3: CSS3 Hiện đại</span>
+                        <span class="badge bg-primary">Đang học</span>
+                    </li>
+                    <li class="list-group-item">
+                        <span>Chương 4: Bootstrap 6</span>
+                        <span class="badge bg-warning text-dark">Mới</span>
+                    </li>
+                </ul>
+            </section>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
