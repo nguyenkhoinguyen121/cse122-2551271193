@@ -1,10 +1,13 @@
 # Repository Agent Instructions
 
+Follow these shared rules for every change in this repository.
+
 ## Project overview
 
 - This is a small CSE 122 HTML/CSS repository.
-- Assignment work is stored in separate numbered directories from `ex01/` through `ex18/`.
+- Assignment work is stored in standalone numbered directories from `ex01/` through `ex25/`.
 - Each exercise is standalone: its entry page is `exNN/index.html`, with styles in `exNN/css/style.css` and images in `exNN/images/`.
+- Some exercises also use plain JavaScript in `exNN/js/script.js`; there is no framework or module system.
 - The README contains only the repository name unless a task asks to update it.
 - There is no package manifest, build system, framework, or automated test suite.
 - Exercise pages are Vietnamese-language HTML pages that use plain HTML/CSS and local image assets.
@@ -13,7 +16,7 @@
 
 - Inspect the target exercise directory before editing and preserve any existing exercise-specific patterns.
 - Keep changes isolated to the requested exercise unless the task explicitly asks to update shared or multiple exercises.
-- Use the next available numbered directory for a separate exercise (currently `ex19/`); do not rename or merge existing exercise folders.
+- Use the next available numbered directory for a separate exercise (currently `ex26/`); do not rename or merge existing exercise folders.
 - Keep `index.html` at the exercise directory root.
 - Keep styles in `css/` and images in `images/` within the same exercise directory.
 - Use relative paths that continue to work when the exercise is opened directly in a browser.
@@ -39,11 +42,22 @@
 - Include mobile behavior with `@media` queries when layout changes affect small screens.
 - Use existing local conventions for spacing and formatting; do not reformat untouched CSS.
 - Use readable hex or `rgba()` values and ensure text remains readable against its background.
+- Use responsive breakpoints and check that layouts remain usable at a narrow viewport.
+
+## JavaScript conventions
+
+- Keep JavaScript as standalone browser code in the target exercise's `js/script.js`.
+- Load it with `<script src="js/script.js"></script>` near the end of the target exercise's `index.html`.
+- Use plain DOM APIs and existing exercise-specific names and classes; do not introduce a framework or package.
+- Keep new selectors tied to elements in that exercise and guard them from null where the exercise initializes optional UI.
+- For relative asset updates, use paths rooted at the exercise page, such as `images/00.gif`.
+- Preserve Vietnamese user-facing text and UTF-8 text unless the task explicitly requests copy changes.
 
 ## Validation and completion
 
 - Inspect the final diff and verify that only intended files changed.
 - For HTML or CSS changes, validate local stylesheet and image paths against the target exercise directory.
+- For JavaScript changes, run `node --check exNN/js/script.js` against the affected exercise when Node.js is available.
 - When visual verification is needed, serve the repository with `python3 -m http.server 8000` and open the relevant `exNN/index.html` in a browser.
 - At minimum, check the page at a desktop and narrow viewport.
 - Report that no automated test/build command exists if no validation runner is available.
