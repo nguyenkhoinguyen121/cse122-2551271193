@@ -1,24 +1,21 @@
 const formDangKy = document.getElementById("form-dang-ky");
-const thongBaoThanhCong = document.getElementById("thong-bao-thanh-cong");
+const thongBao = document.getElementById("thong-bao");
 
 formDangKy.addEventListener("submit", function (suKien) {
     suKien.preventDefault();
-    suKien.stopPropagation();
 
     if (!formDangKy.checkValidity()) {
-        thongBaoThanhCong.classList.add("d-none");
         formDangKy.classList.add("was-validated");
+        thongBao.classList.add("d-none");
         return;
     }
 
-    formDangKy.classList.add("was-validated");
-    thongBaoThanhCong.classList.remove("d-none");
-    thongBaoThanhCong.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    thongBao.classList.remove("d-none");
 });
 
 formDangKy.addEventListener("reset", function () {
     window.setTimeout(function () {
         formDangKy.classList.remove("was-validated");
-        thongBaoThanhCong.classList.add("d-none");
+        thongBao.classList.add("d-none");
     }, 0);
 });
