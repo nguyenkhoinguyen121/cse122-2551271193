@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: #f3f5f7;
+    color: #263238;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.travel-page {
+    max-width: 1280px;
+    padding: 64px 16px;
+}
+
+.carousel-panel {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+    border: 1px solid #dde2e5;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 10px 24px rgba(38, 50, 56, 0.08);
+}
+
+.carousel-panel h1 {
+    margin: 0 0 18px;
+    color: #0878b9;
+    font-size: 28px;
+    text-align: center;
+}
+
+.destination-carousel {
+    width: min(720px, 100%);
+    margin: 0 auto;
+}
+
+.destination-carousel .carousel-item {
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.destination-carousel .carousel-item img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    right: 32%;
+    bottom: 45px;
+    left: 32%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 5px;
+    background: rgba(38, 50, 56, 0.72);
+    font-size: 12px;
+}
+
+.carousel-caption strong {
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.carousel-caption span {
+    color: #ffffff;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 44px;
+    opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.78);
+    background-size: 55%;
+    filter: none;
+}
+
+.travel-tabs {
+    gap: 8px;
+    margin: 18px 0 10px;
+}
+
+.travel-tabs .nav-link {
+    min-width: 84px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: transparent;
+    color: #607d8b;
+    font-size: 12px;
+}
+
+.travel-tabs .nav-link.active {
+    background: #0878b9;
+    color: #ffffff;
+}
+
+.travel-tab-content {
+    min-height: 64px;
+    padding: 14px;
+    border: 1px solid #dde2e5;
+    border-radius: 8px;
+    color: #607d8b;
+    font-size: 12px;
+}
+
+@media (max-width: 767.98px) {
+    .travel-page {
+        padding: 24px 12px;
+    }
+
+    .carousel-panel {
+        padding: 16px;
+    }
+
+    .carousel-panel h1 {
+        font-size: 22px;
+    }
+
+    .destination-carousel .carousel-item,
+    .destination-carousel .carousel-item img {
+        height: 220px;
+    }
+
+    .carousel-caption {
+        right: 18%;
+        left: 18%;
+    }
+}
