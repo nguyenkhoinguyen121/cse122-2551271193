@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng kết quả học tập</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container student-page">
+        <section class="grade-card">
+            <div class="grade-header">
+                <h1>Bảng kết quả học tập</h1>
+                <span class="semester-badge">Học kỳ 2 - 2026</span>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table grade-table align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">Mã SV</th>
+                            <th scope="col">Họ và tên</th>
+                            <th scope="col">Lớp</th>
+                            <th scope="col">Điểm TB</th>
+                            <th scope="col">Trạng thái</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bang-sinh-vien"></tbody>
+                </table>
+            </div>
+
+            <nav aria-label="Phân trang bảng sinh viên">
+                <ul class="pagination justify-content-center mb-0" id="phan-trang">
+                    <li class="page-item" id="nut-truoc">
+                        <button class="page-link" type="button" id="button-truoc">Trước</button>
+                    </li>
+                    <li class="page-item" id="trang-1"><button class="page-link" type="button" data-page="1">1</button></li>
+                    <li class="page-item" id="trang-2"><button class="page-link" type="button" data-page="2">2</button></li>
+                    <li class="page-item" id="trang-3"><button class="page-link" type="button" data-page="3">3</button></li>
+                    <li class="page-item" id="nut-sau">
+                        <button class="page-link" type="button" id="button-sau">Sau</button>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: #f3f5f7;
+    color: #263238;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.student-page {
+    max-width: 1280px;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 64px 16px;
+}
+
+.grade-card {
+    width: min(850px, 100%);
+    padding: 24px;
+    border: 1px solid #dde2e5;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 10px 24px rgba(38, 50, 56, 0.08);
+}
+
+.grade-header {
+    width: min(760px, 100%);
+    min-height: 66px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto 18px;
+    padding: 12px 16px;
+    border: 1px solid #dde2e5;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.grade-header h1 {
+    margin: 0;
+    color: #263238;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.semester-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #0878b9;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.table-responsive {
+    width: min(760px, 100%);
+    margin: 0 auto 18px;
+    border: 1px solid #dfe4e7;
+    border-radius: 7px 7px 0 0;
+}
+
+.grade-table {
+    margin: 0;
+    font-size: 12px;
+}
+
+.grade-table thead {
+    background: #263238;
+    color: #ffffff;
+}
+
+.grade-table th,
+.grade-table td {
+    padding: 9px 10px;
+    border-color: #dde2e5;
+    white-space: nowrap;
+}
+
+.grade-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.status-badge {
+    display: inline-block;
+    min-width: 34px;
+    padding: 3px 7px;
+    border-radius: 999px;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.status-pass {
+    background: #20b68a;
+}
+
+.status-retry {
+    background: #ffc107;
+    color: #263238;
+}
+
+.pagination {
+    gap: 3px;
+}
+
+.pagination .page-link {
+    min-width: 36px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-color: #b9c5cc;
+    border-radius: 5px;
+    color: #7a8791;
+    font-size: 12px;
+}
+
+.pagination .page-item.active .page-link {
+    border-color: #0878b9;
+    background: #0878b9;
+    color: #ffffff;
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #adb5bd;
+}
+
+@media (max-width: 767.98px) {
+    .student-page {
+        padding: 24px 12px;
+    }
+
+    .grade-card {
+        padding: 12px;
+    }
+
+    .grade-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+        min-height: auto;
+    }
+
+    .grade-header h1 {
+        font-size: 16px;
+    }
+}
