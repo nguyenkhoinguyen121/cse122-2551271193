@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: #f3f5f7;
+    color: #263238;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.travel-page {
+    max-width: 1280px;
+    padding: 64px 16px;
+}
+
+.destination-panel {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+    border: 1px solid #dde2e5;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 10px 24px rgba(38, 50, 56, 0.08);
+}
+
+.destination-panel h1 {
+    margin: 0 0 18px;
+    color: #d95c63;
+    font-size: 26px;
+    text-align: center;
+}
+
+.destination-cards {
+    --bs-gutter-x: 16px;
+    --bs-gutter-y: 16px;
+    margin: 0;
+}
+
+.destination-cards > [class*="col-"] {
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
+.destination-card {
+    overflow: hidden;
+    border: 1px solid #dde2e5;
+    border-radius: 8px;
+}
+
+.destination-card .card-img-top {
+    height: 150px;
+    border-radius: 7px 7px 0 0;
+    object-fit: cover;
+}
+
+.destination-card .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 14px;
+}
+
+.destination-card .card-title {
+    margin: 0 0 7px;
+    color: #263238;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.destination-card .card-text {
+    min-height: 48px;
+    margin: 0 0 10px;
+    color: #78909c;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.btn-detail {
+    width: 100%;
+    margin-top: auto;
+    padding: 7px 10px;
+    border: 0;
+    border-radius: 5px;
+    background: #e83f57;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.btn-detail:hover,
+.btn-detail:focus {
+    background: #d7354c;
+    color: #ffffff;
+}
+
+.travel-accordion {
+    margin-top: 18px;
+    overflow: hidden;
+    border: 1px solid #dde2e5;
+    border-radius: 8px;
+}
+
+.travel-accordion .accordion-item {
+    border: 0;
+    border-bottom: 1px solid #dde2e5;
+}
+
+.travel-accordion .accordion-item:last-child {
+    border-bottom: 0;
+}
+
+.travel-accordion .accordion-button {
+    min-height: 44px;
+    padding: 10px 14px;
+    background: #ffffff;
+    color: #263238;
+    font-size: 12px;
+    box-shadow: none;
+}
+
+.travel-accordion .accordion-button:not(.collapsed) {
+    border-bottom: 0;
+    background: #63b5eb;
+    color: #0d5d96;
+}
+
+.travel-accordion .accordion-button::after {
+    display: none;
+}
+
+.travel-accordion .accordion-body {
+    padding: 10px 14px;
+    border-top: 1px solid #dde2e5;
+    color: #607d8b;
+    font-size: 12px;
+}
+
+@media (max-width: 767.98px) {
+    .travel-page {
+        padding: 24px 12px;
+    }
+
+    .destination-panel {
+        padding: 16px;
+    }
+
+    .destination-panel h1 {
+        font-size: 22px;
+    }
+
+    .destination-card .card-img-top {
+        height: 220px;
+    }
+}
