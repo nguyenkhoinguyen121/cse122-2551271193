@@ -1,0 +1,111 @@
+:root {
+    --club-primary: #2563eb;
+    --club-dark: #1e293b;
+    --club-light: #f1f5f9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 45%, #f8fafc 100%);
+    color: var(--club-dark);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.club-card {
+    padding: 28px;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 18px 50px rgba(30, 64, 175, 0.12);
+}
+
+.club-header {
+    margin: -28px -28px 24px;
+    padding: 28px 20px 24px;
+    border-radius: 16px 16px 0 0;
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+    color: #ffffff;
+}
+
+.club-icon {
+    width: 54px;
+    height: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.club-header h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.club-header p {
+    margin: 0;
+    color: #dbeafe;
+}
+
+.form-label {
+    color: #334155;
+    font-weight: 700;
+}
+
+.form-control,
+.form-select {
+    min-height: 46px;
+    border-color: #cbd5e1;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.14);
+}
+
+.form-check-input:checked {
+    border-color: var(--club-primary);
+    background-color: var(--club-primary);
+}
+
+.btn-primary {
+    border-color: var(--club-primary);
+    background-color: var(--club-primary);
+}
+
+@media (max-width: 575.98px) {
+    body {
+        background: #eff6ff;
+    }
+
+    .container {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .club-card {
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    .club-header {
+        margin: -16px -16px 20px;
+        padding: 22px 14px 20px;
+        border-radius: 12px 12px 0 0;
+    }
+
+    .club-header h1 {
+        font-size: 24px;
+    }
+}
